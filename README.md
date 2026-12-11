@@ -33,10 +33,13 @@
 ## Input:
 
 ### Output:
+<img width="1001" height="722" alt="Screenshot 2026-12-11 112847" src="https://github.com/user-attachments/assets/1c704f45-7272-4bfe-a10d-f82303075c42" />
+<img width="1427" height="611" alt="Screenshot 2026-12-11 112812" src="https://github.com/user-attachments/assets/6be0ce94-3647-4f8b-8df3-c7ce4f8b7d80" />
+<img width="665" height="423" alt="Screenshot 2026-12-11 112744" src="https://github.com/user-attachments/assets/2e0261fd-3a7e-499b-a4db-68eab4442cfe" />
 
 
-### Name:
-### Register Number:
+### Name: Shanmuga shree.G
+### Register Number: 212226230155
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
